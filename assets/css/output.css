@@ -603,9 +603,6 @@
   .text-\[\#15803D\] {
     color: #15803D;
   }
-  .text-\[32\] {
-    color: 32;
-  }
   .text-btn-primary {
     color: var(--color-btn-primary);
   }
@@ -637,9 +634,6 @@
     }
     .md\:flex {
       display: flex;
-    }
-    .md\:grid {
-      display: grid;
     }
     .md\:hidden {
       display: none;
@@ -707,10 +701,6 @@
     }
     .lg\:text-\[56px\] {
       font-size: 56px;
-    }
-    .lg\:font-bold {
-      --tw-font-weight: var(--font-weight-bold);
-      font-weight: var(--font-weight-bold);
     }
     .lg\:font-extrabold {
       --tw-font-weight: var(--font-weight-extrabold);
